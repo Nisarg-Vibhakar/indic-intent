@@ -1,0 +1,4 @@
+node_modules/
+dist/
+web/public/model/
+web/src/generated/

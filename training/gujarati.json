@@ -1,0 +1,12 @@
+{"note":"Written by Claude on 2026-12-29 before the trained model existed. Not checked by a native speaker. Gujarati is not in the training data.",
+"items":[
+["કાલે સવારે છ વાગ્યાનું એલાર્મ મૂકો","alarm_set"],["મારા બધા એલાર્મ બતાવો","alarm_query"],["સાત વાગ્યાનું એલાર્મ કાઢી નાખો","alarm_remove"],
+["આજે વરસાદ પડશે?","weather_query"],["અમદાવાદમાં હવામાન કેવું છે","weather_query"],["કાલે ઠંડી હશે?","weather_query"],
+["એક સરસ ગીત વગાડો","play_music"],["અરિજિત સિંહનું ગીત વગાડો","play_music"],["રેડિયો ચાલુ કરો","play_radio"],
+["લાઇટ બંધ કરો","iot_hue_lightoff"],["રૂમની લાઇટ ચાલુ કરો","iot_hue_lighton"],["લાઇટ થોડી ધીમી કરો","iot_hue_lightdim"],
+["મમ્મીને ઇમેઇલ મોકલો","email_sendemail"],["કોઈ નવા ઇમેઇલ આવ્યા છે?","email_query"],["અત્યારે કેટલા વાગ્યા છે","datetime_query"],
+["આજે કઈ તારીખ છે","datetime_query"],["આજના સમાચાર શું છે","news_query"],["કાલે મારી કોઈ મીટિંગ છે?","calendar_query"],
+["શુક્રવારે મીટિંગ ઉમેરો","calendar_set"],["અવાજ વધારો","audio_volume_up"],["અવાજ ઓછો કરો","audio_volume_down"],
+["મને એક જોક કહો","general_joke"],["મુંબઈની ટ્રેન ટિકિટ બુક કરો","transport_ticket"],["રસ્તા પર ટ્રાફિક કેવો છે","transport_traffic"],
+["ખરીદીની યાદીમાં દૂધ ઉમેરો","lists_createoradd"],["પિઝા ઓર્ડર કરો","takeaway_order"],["ઢોકળાં કેવી રીતે બનાવવા","cooking_recipe"],
+["ડોલરનો ભાવ શું છે","qa_currency"],["કોફી બનાવો","iot_coffee"],["ઘર સાફ કરવાનું મશીન ચાલુ કરો","iot_cleaning"]]}

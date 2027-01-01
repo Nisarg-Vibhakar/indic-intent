@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f8f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121615" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="An intent model for Indian languages that runs in the browser, with no network." />
+    <title>Offline intent detection for Indian languages</title>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main>
+      <h1>Offline intent detection for Indian languages</h1>
+
+      <section id="status" aria-label="Model status">
+        <div class="status-line">
+          <strong id="status-text">Getting ready</strong>
+          <span id="network">Online</span>
+        </div>
+        <p id="status-detail">Looking for a saved copy of the model.</p>
+        <progress id="progress" aria-label="Model download"></progress>
+        <button id="retry" type="button" hidden>Try again</button>
+        <noscript>This page needs JavaScript, because the model runs in your browser.</noscript>
+      </section>
+
+      <section aria-label="Try it">
+        <label for="command">Type a command</label>
+        <textarea id="command" rows="2" dir="auto" maxlength="400" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+        <h2 class="visually-hidden">Examples</h2>
+        <ul id="examples"></ul>
+
+        <div id="result">
+          <p id="placeholder" hidden>Placeholder model: it is untrained, so these predictions mean nothing yet.</p>
+          <p id="empty"></p>
+          <div id="output" hidden>
+            <div class="headline">
+              <h2 id="intent"></h2>
+              <span id="time"></span>
+            </div>
+            <div class="subline">
+              <span id="label"></span>
+              <span>measured on this device</span>
+            </div>
+            <ol id="top" aria-label="Top three intents"></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" aria-labelledby="about">
+        <h2 id="about">What this is</h2>
+        <p>
+          An independent experiment by Nisarg Vibhakar, prompted by the future-work section of the
+          <a href="https://www.360labs.ai/research/slm360-paper">SLM360 paper</a>. Not affiliated with 360 Labs.
+          <a href="https://github.com/Nisarg-Vibhakar/indic-intent">Code, tests and known limits</a>.
+        </p>
+        <p>
+          A small text classifier runs inside this page. What you type is never sent anywhere. The time shown covers
+          tokenizing and the model run, not the typing delay.
+        </p>
+        <dl id="facts"></dl>
+        <h3>Accuracy by language</h3>
+        <dl id="accuracy"></dl>
+        <p id="results-note"></p>
+        <p class="credits">
+          Built on
+          <a href="https://huggingface.co/intfloat/multilingual-e5-small">multilingual-e5-small</a>, trained and tested
+          on <a href="https://github.com/alexa/massive">MASSIVE</a> by Amazon, used under
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. &ldquo;Not a command&rdquo; was
+          trained on <a href="https://github.com/clinc/oos-eval">CLINC150</a> (CC BY 3.0) and Wikipedia sentences
+          (CC BY-SA). Hinglish was made by converting the Hindi sentences to English letters.
+        </p>
+      </section>
+    </main>
+    <div id="announcer" class="visually-hidden" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

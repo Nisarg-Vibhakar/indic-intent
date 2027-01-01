@@ -1,0 +1,15 @@
+{
+  "size_mb": 48.3,
+  "intents": 60,
+  "test_rows_per_language": 2974,
+  "accuracy": {
+    "en-US": 0.88,
+    "hi-IN": 0.8628,
+    "ta-IN": 0.8423,
+    "te-IN": 0.8443,
+    "kn-IN": 0.8433,
+    "ml-IN": 0.8638,
+    "bn-BD": 0.8517,
+    "ur-PK": 0.849
+  }
+}

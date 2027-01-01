@@ -1,0 +1,221 @@
+{
+ "note": "Written by Claude before the v2 training data and model existed. Not checked by a native speaker.",
+ "hinglish": [
+  [
+   "subah saat baje jaga dena",
+   "alarm_set"
+  ],
+  [
+   "kal 5 baje ka alarm set karo",
+   "alarm_set"
+  ],
+  [
+   "mujhe 6:30 pe utha dena",
+   "alarm_set"
+  ],
+  [
+   "mere kaun kaun se alarm lage hain",
+   "alarm_query"
+  ],
+  [
+   "saare alarm hata do",
+   "alarm_remove"
+  ],
+  [
+   "kal mausam kaisa rahega",
+   "weather_query"
+  ],
+  [
+   "aaj dhoop niklegi kya",
+   "weather_query"
+  ],
+  [
+   "mumbai mein baarish ho rahi hai kya",
+   "weather_query"
+  ],
+  [
+   "bahar kitni garmi hai",
+   "weather_query"
+  ],
+  [
+   "time kya hua hai",
+   "datetime_query"
+  ],
+  [
+   "aaj kaun sa din hai",
+   "datetime_query"
+  ],
+  [
+   "aaj tareekh kya hai",
+   "datetime_query"
+  ],
+  [
+   "batti bujha do",
+   "iot_hue_lightoff"
+  ],
+  [
+   "bedroom ki light off kar do",
+   "iot_hue_lightoff"
+  ],
+  [
+   "kitchen ki light on karo",
+   "iot_hue_lighton"
+  ],
+  [
+   "light jala do",
+   "iot_hue_lighton"
+  ],
+  [
+   "kishore kumar ke gaane bajao",
+   "play_music"
+  ],
+  [
+   "koi accha sa gana lagao",
+   "play_music"
+  ],
+  [
+   "purane gaane sunao",
+   "play_music"
+  ],
+  [
+   "radio chala do",
+   "play_radio"
+  ],
+  [
+   "fm lagao",
+   "play_radio"
+  ],
+  [
+   "volume badha do",
+   "audio_volume_up"
+  ],
+  [
+   "awaz tez karo",
+   "audio_volume_up"
+  ],
+  [
+   "volume thoda kam kar do",
+   "audio_volume_down"
+  ],
+  [
+   "awaaz band kar do",
+   "audio_volume_mute"
+  ],
+  [
+   "papa ko mail karo ki main late aaunga",
+   "email_sendemail"
+  ],
+  [
+   "boss ko email bhej do",
+   "email_sendemail"
+  ],
+  [
+   "koi naya mail aaya hai kya",
+   "email_query"
+  ],
+  [
+   "taaza khabar batao",
+   "news_query"
+  ],
+  [
+   "cricket ki news batao",
+   "news_query"
+  ],
+  [
+   "kal 4 baje meeting rakh do",
+   "calendar_set"
+  ],
+  [
+   "mujhe shaam ko dawai lene ki yaad dilana",
+   "calendar_set"
+  ],
+  [
+   "aaj meri kya kya meetings hain",
+   "calendar_query"
+  ],
+  [
+   "koi mazedaar chutkula sunao",
+   "general_joke"
+  ],
+  [
+   "ek joke sunao",
+   "general_joke"
+  ],
+  [
+   "airport ke liye cab book kar do",
+   "transport_taxi"
+  ],
+  [
+   "delhi ki train ticket book karo",
+   "transport_ticket"
+  ],
+  [
+   "shopping list mein doodh daal do",
+   "lists_createoradd"
+  ],
+  [
+   "ek pizza order kar do",
+   "takeaway_order"
+  ],
+  [
+   "biryani kaise banate hain",
+   "cooking_recipe"
+  ],
+  [
+   "ek cup coffee bana do",
+   "iot_coffee"
+  ]
+ ],
+ "none": {
+  "en": [
+   "my lawyer said the contract is void",
+   "the stock market crashed in 1929",
+   "can you fix this python bug",
+   "i think she left her keys in the car",
+   "translate this paragraph into french",
+   "how do i reset my bank password",
+   "photosynthesis happens in the leaves",
+   "he scored a century at lords",
+   "why is my knee hurting",
+   "write an essay about freedom",
+   "the red one is bigger than the blue one",
+   "my flight got delayed and i lost my bag",
+   "blah blah blah",
+   "qwerty uiop",
+   "9876543210",
+   "SELECT name FROM customers",
+   "lorem ipsum dolor sit amet",
+   "is this laptop under warranty"
+  ],
+  "hi": [
+   "मेरी बहन की शादी अगले साल है",
+   "यह किताब बहुत मोटी है",
+   "मुझे सिर में दर्द हो रहा है",
+   "वह कल दफ्तर नहीं आया",
+   "पानी सौ डिग्री पर उबलता है",
+   "मेरा पासपोर्ट खो गया है"
+  ],
+  "hinglish": [
+   "mera phone kho gaya hai",
+   "yeh shirt bahut mehngi hai",
+   "wo ladka bahut tez bhaagta hai",
+   "mujhe loan chahiye",
+   "meri gaadi kharab ho gayi",
+   "usne mujhe jhooth bola"
+  ],
+  "other": [
+   "என் நாய்க்கு உடம்பு சரியில்லை",
+   "நான் நேற்று புத்தகம் படித்தேன்",
+   "నా కారు పాడైపోయింది",
+   "ఆమె చాలా తెలివైనది",
+   "ನನ್ನ ಫೋನ್ ಕಳೆದುಹೋಗಿದೆ",
+   "ಅವನು ನನ್ನ ತಮ್ಮ",
+   "എന്റെ വീട് വലുതാണ്",
+   "അവൾ ഇന്നലെ വന്നില്ല",
+   "আমার মাথা ব্যথা করছে",
+   "সে আমার বন্ধু",
+   "میری گاڑی خراب ہو گئی ہے",
+   "یہ کتاب بہت اچھی ہے"
+  ]
+ }
+}
